@@ -39,6 +39,11 @@ Lize Pirenne, Gaspard Lambrechts, Norman Marlier, Maxence De La Brassinne Bonard
 Matthias Pirlet, Adrien Bolland, Alexandre Huynen, Quentin Louveaux, <span class="author-me">Gilles Louppe</span>, Damien Ernst.<br>
 <span class="badge badge-journal">Electric Power Systems Research</span>
 
+**Reconciling European Electricity Data with Diffusion Priors Learned from Observations Alone**
+[paper](https://arxiv.org/abs/2611.09265){:.pub-link}<br>
+Matthias Pirlet, Adrien Bolland, <span class="author-me">Gilles Louppe</span>, Damien Ernst.<br>
+<span class="badge badge-workshop">AI4PowerGrids workshop, NeurIPS 2026</span>
+
 **The Physical Limit of Neural Hypoxia Detection in the Black Sea from Satellite Observations**
 [paper](https://arxiv.org/abs/2604.25608){:.pub-link}<br>
 Victor Mangeleer, Luc Vandenbulcke, Marilaure Grégoire, <span class="author-me">Gilles Louppe</span>.<br>
@@ -57,11 +62,6 @@ Maximilian Dax, Theo Heimel, <span class="author-me">Gilles Louppe</span>.<br>
 **Accounting for Hysteresis and Eddy Currents in Finite Element Simulations of Ferromagnetic Laminated Cores using a Recurrent Neural Network**
 [paper](https://arxiv.org/abs/2607.14321){:.pub-link} [code](https://gitlab.onelab.info/getdp/lamnet){:.pub-link}<br>
 Florent Purnode, Louis Denis, François Henrotte, <span class="author-me">Gilles Louppe</span>, Christophe Geuzaine.<br>
-<span class="badge badge-preprint">pre-print</span>
-
-**Reconciling European Electricity Data with Diffusion Priors Learned from Observations Alone**
-[paper](https://arxiv.org/abs/2611.09265){:.pub-link}<br>
-Matthias Pirlet, Adrien Bolland, <span class="author-me">Gilles Louppe</span>, Damien Ernst.<br>
 <span class="badge badge-preprint">pre-print</span>
 
 **Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods**
