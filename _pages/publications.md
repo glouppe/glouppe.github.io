@@ -14,6 +14,11 @@ Legend: <span class="badge badge-preprint">pre-print</span> <span class="badge b
 ## 2026
 {:.pub-year}
 
+**Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes**
+[paper](https://arxiv.org/abs/2512.14177){:.pub-link}<br>
+Joseph Hoche, Andrei Bursuc, David Brellmann, <span class="author-me">Gilles Louppe</span>, Pavel Izmailov, Angela Yao, Gianni Franchi.<br>
+<span class="badge badge-conference">AAAI 2027</span>
+
 **Predict-Project-Renoise: Sampling Diffusion Models under Hard Constraints**
 [paper](https://arxiv.org/abs/2601.21033){:.pub-link}<br>
 Omer Rochman, <span class="author-me">Gilles Louppe</span>.<br>
@@ -47,6 +52,16 @@ Maximilian Dax, Theo Heimel, <span class="author-me">Gilles Louppe</span>.<br>
 **Accounting for Hysteresis and Eddy Currents in Finite Element Simulations of Ferromagnetic Laminated Cores using a Recurrent Neural Network**
 [paper](https://arxiv.org/abs/2607.14321){:.pub-link} [code](https://gitlab.onelab.info/getdp/lamnet){:.pub-link}<br>
 Florent Purnode, Louis Denis, François Henrotte, <span class="author-me">Gilles Louppe</span>, Christophe Geuzaine.<br>
+<span class="badge badge-preprint">pre-print</span>
+
+**Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods**
+[paper](https://arxiv.org/abs/2612.07328){:.pub-link}<br>
+Gérôme Andry, Thomas Savary, François Rozet, <span class="author-me">Gilles Louppe</span>.<br>
+<span class="badge badge-preprint">pre-print</span>
+
+**Chromatic Gibbs Sampling for Long-Range Data Assimilation**
+[paper](https://arxiv.org/abs/2612.07667){:.pub-link}<br>
+Fanny Bodart, Gérôme Andry, François Rozet, <span class="author-me">Gilles Louppe</span>.<br>
 <span class="badge badge-preprint">pre-print</span>
 
 
@@ -102,11 +117,6 @@ The ATLAS collaboration.<br>
 [paper](https://arxiv.org/abs/2408.15753){:.pub-link}  [code](https://neuralmpm.isach.be/){:.pub-link}<br>
 Omer Rochman Sharabi, Sacha Lewin, <span class="author-me">Gilles Louppe</span>.<br>
 <span class="badge badge-journal">TMLR</span>
-
-**Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes**
-[paper](https://arxiv.org/abs/2512.14177){:.pub-link}<br>
-Joseph Hoche, Andrei Bursuc, David Brellmann, <span class="author-me">Gilles Louppe</span>, Pavel Izmailov, Angela Yao, Gianni Franchi.<br>
-<span class="badge badge-preprint">pre-print</span>
 
 
 ## 2024
