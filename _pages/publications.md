@@ -29,6 +29,11 @@ Omer Rochman, <span class="author-me">Gilles Louppe</span>.<br>
 Thomas Savary, François Rozet, <span class="author-me">Gilles Louppe</span>.<br>
 <span class="badge badge-conference">ICML 2026</span>
 
+**Deference with attributions in LLM Cascades**
+[paper](https://doi.org/10.18653/2026.findings-emnlp.1374){:.pub-link}<br>
+Lize Pirenne, Gaspard Lambrechts, Norman Marlier, Maxence De La Brassinne Bonardeaux, <span class="author-me">Gilles Louppe</span>, Damien Ernst.<br>
+<span class="badge badge-conference">Findings of EMNLP 2026</span>
+
 **Bayesian inference for estimating generation costs in electricity markets**
 [paper](https://doi.org/10.1016/j.epsr.2026.113541){:.pub-link}<br>
 Matthias Pirlet, Adrien Bolland, Alexandre Huynen, Quentin Louveaux, <span class="author-me">Gilles Louppe</span>, Damien Ernst.<br>
@@ -52,6 +57,11 @@ Maximilian Dax, Theo Heimel, <span class="author-me">Gilles Louppe</span>.<br>
 **Accounting for Hysteresis and Eddy Currents in Finite Element Simulations of Ferromagnetic Laminated Cores using a Recurrent Neural Network**
 [paper](https://arxiv.org/abs/2607.14321){:.pub-link} [code](https://gitlab.onelab.info/getdp/lamnet){:.pub-link}<br>
 Florent Purnode, Louis Denis, François Henrotte, <span class="author-me">Gilles Louppe</span>, Christophe Geuzaine.<br>
+<span class="badge badge-preprint">pre-print</span>
+
+**Reconciling European Electricity Data with Diffusion Priors Learned from Observations Alone**
+[paper](https://arxiv.org/abs/2611.09265){:.pub-link}<br>
+Matthias Pirlet, Adrien Bolland, <span class="author-me">Gilles Louppe</span>, Damien Ernst.<br>
 <span class="badge badge-preprint">pre-print</span>
 
 **Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods**
