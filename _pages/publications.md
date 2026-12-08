@@ -14,11 +14,6 @@ Legend: <span class="badge badge-preprint">pre-print</span> <span class="badge b
 ## 2026
 {:.pub-year}
 
-**Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes**
-[paper](https://arxiv.org/abs/2512.14177){:.pub-link}<br>
-Joseph Hoche, Andrei Bursuc, David Brellmann, <span class="author-me">Gilles Louppe</span>, Pavel Izmailov, Angela Yao, Gianni Franchi.<br>
-<span class="badge badge-conference">AAAI 2027</span>
-
 **Predict-Project-Renoise: Sampling Diffusion Models under Hard Constraints**
 [paper](https://arxiv.org/abs/2601.21033){:.pub-link}<br>
 Omer Rochman, <span class="author-me">Gilles Louppe</span>.<br>
@@ -28,6 +23,11 @@ Omer Rochman, <span class="author-me">Gilles Louppe</span>.<br>
 [paper](https://arxiv.org/abs/2605.20028){:.pub-link}<br>
 Thomas Savary, François Rozet, <span class="author-me">Gilles Louppe</span>.<br>
 <span class="badge badge-conference">ICML 2026</span>
+
+**Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes**
+[paper](https://arxiv.org/abs/2512.14177){:.pub-link}<br>
+Joseph Hoche, Andrei Bursuc, David Brellmann, <span class="author-me">Gilles Louppe</span>, Pavel Izmailov, Angela Yao, Gianni Franchi.<br>
+<span class="badge badge-conference">AAAI 2027</span>
 
 **Deference with attributions in LLM Cascades**
 [paper](https://doi.org/10.18653/2026.findings-emnlp.1374){:.pub-link}<br>
