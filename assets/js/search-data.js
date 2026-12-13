@@ -127,8 +127,8 @@ ninja.data = [{
           section: "News",},{id: "news-congratulations-to-omer-for-defending-his-phd-thesis-data-driven-models-of-physical-systems-efficiency-consistency-and-inference-at-scale-ocean-say-hi-to-the-sf-fog-fog",
           title: 'Congratulations to Omer for defending his PhD thesis Data-Driven Models of Physical Systems:...',
           description: "",
-          section: "News",},{id: "news-i-leveled-up-to-full-professor-at-the-university-of-liège-tada",
-          title: 'I leveled up to Full Professor at the University of Liège :tada:',
+          section: "News",},{id: "news-level-up-i-have-been-promoted-to-full-professor",
+          title: 'Level up! I have been promoted to Full Professor.',
           description: "",
           section: "News",},{
         id: 'social-email',
