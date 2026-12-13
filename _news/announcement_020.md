@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I leveled up to Full Professor at the University of Liège :tada:
+Level up! I have been promoted to Full Professor.
